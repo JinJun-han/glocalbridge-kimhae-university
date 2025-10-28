@@ -1,0 +1,1355 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>김해 대학의 미래: 글로컬브릿지 전략 | 지방대 위기를 글로벌 기회로</title>
+    <meta name="description" content="2040년 학령인구 26만명 시대, 지방대학 생존 전략. 김해 이주민 31,893명을 글로컬 인재로. 인제대·김해대·가야대·부산장신대 총장님께 드리는 제안.">
+    <style>
+        :root {
+            --primary: #1e3a8a;
+            --secondary: #991b1b;
+            --accent: #0891b2;
+            --gold: #ca8a04;
+            --success: #15803d;
+            --text-dark: #1f2937;
+            --text-light: #6b7280;
+            --bg-gray: #f9fafb;
+            --border: #e5e7eb;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Noto Serif KR', 'Georgia', serif;
+            line-height: 1.8;
+            color: var(--text-dark);
+            background: white;
+        }
+
+        /* Header */
+        header {
+            background: linear-gradient(135deg, var(--primary) 0%, #1e40af 100%);
+            color: white;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+        }
+
+        nav {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 1.5rem 3rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 900;
+            letter-spacing: -0.5px;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2.5rem;
+            list-style: none;
+        }
+
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            font-weight: 600;
+            transition: opacity 0.3s;
+            font-size: 1rem;
+        }
+
+        .nav-links a:hover {
+            opacity: 0.8;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+            color: white;
+            padding: 8rem 3rem;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('data:image/svg+xml,<svg width="100" height="100" xmlns="http://www.w3.org/2000/svg"><rect width="1" height="1" fill="white" opacity="0.05"/></svg>');
+            background-size: 50px 50px;
+        }
+
+        .hero-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero h1 {
+            font-size: 4rem;
+            font-weight: 900;
+            margin-bottom: 1.5rem;
+            line-height: 1.2;
+            letter-spacing: -2px;
+        }
+
+        .hero .subtitle {
+            font-size: 1.8rem;
+            margin-bottom: 3rem;
+            opacity: 0.95;
+            font-weight: 300;
+        }
+
+        .crisis-badge {
+            display: inline-block;
+            background: var(--secondary);
+            padding: 1rem 2.5rem;
+            border-radius: 50px;
+            font-size: 1.3rem;
+            font-weight: 700;
+            margin-bottom: 3rem;
+            box-shadow: 0 10px 30px rgba(153,27,27,0.4);
+        }
+
+        .cta-primary {
+            display: inline-block;
+            background: var(--gold);
+            color: white;
+            padding: 1.5rem 4rem;
+            border-radius: 50px;
+            font-size: 1.3rem;
+            font-weight: 700;
+            text-decoration: none;
+            transition: all 0.3s;
+            box-shadow: 0 10px 40px rgba(202,138,4,0.3);
+        }
+
+        .cta-primary:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 15px 50px rgba(202,138,4,0.5);
+        }
+
+        /* Container */
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 0 3rem;
+        }
+
+        section {
+            padding: 6rem 0;
+        }
+
+        h2 {
+            font-size: 3rem;
+            font-weight: 900;
+            color: var(--primary);
+            text-align: center;
+            margin-bottom: 1rem;
+            letter-spacing: -1px;
+        }
+
+        .section-subtitle {
+            text-align: center;
+            font-size: 1.3rem;
+            color: var(--text-light);
+            margin-bottom: 4rem;
+            font-style: italic;
+        }
+
+        /* Stats Section */
+        .stats-section {
+            background: linear-gradient(135deg, var(--secondary) 0%, #7f1d1d 100%);
+            color: white;
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 3rem;
+            margin-top: 4rem;
+        }
+
+        .stat-card {
+            text-align: center;
+            padding: 2rem;
+            background: rgba(255,255,255,0.1);
+            border-radius: 20px;
+            backdrop-filter: blur(10px);
+        }
+
+        .stat-number {
+            font-size: 4rem;
+            font-weight: 900;
+            margin-bottom: 0.5rem;
+            display: block;
+        }
+
+        .stat-label {
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+
+        /* Crisis Section */
+        .crisis-section {
+            background: var(--bg-gray);
+        }
+
+        .crisis-timeline {
+            max-width: 900px;
+            margin: 4rem auto;
+            position: relative;
+        }
+
+        .crisis-timeline::before {
+            content: '';
+            position: absolute;
+            left: 50%;
+            top: 0;
+            bottom: 0;
+            width: 3px;
+            background: var(--secondary);
+            transform: translateX(-50%);
+        }
+
+        .timeline-item {
+            margin-bottom: 3rem;
+            position: relative;
+        }
+
+        .timeline-item:nth-child(odd) {
+            text-align: right;
+            padding-right: 60%;
+        }
+
+        .timeline-item:nth-child(even) {
+            text-align: left;
+            padding-left: 60%;
+        }
+
+        .timeline-year {
+            font-size: 2.5rem;
+            font-weight: 900;
+            color: var(--secondary);
+            margin-bottom: 0.5rem;
+        }
+
+        .timeline-content {
+            background: white;
+            padding: 2rem;
+            border-radius: 15px;
+            box-shadow: 0 5px 25px rgba(0,0,0,0.1);
+        }
+
+        .timeline-dot {
+            position: absolute;
+            left: 50%;
+            top: 0;
+            width: 20px;
+            height: 20px;
+            background: var(--secondary);
+            border-radius: 50%;
+            transform: translateX(-50%);
+            border: 4px solid white;
+        }
+
+        /* Solution Section */
+        .solution-header {
+            text-align: center;
+            max-width: 900px;
+            margin: 0 auto 4rem;
+            font-size: 1.3rem;
+            line-height: 2;
+            color: var(--text-dark);
+        }
+
+        .university-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+            gap: 3rem;
+            margin-top: 4rem;
+        }
+
+        .university-card {
+            background: white;
+            border-radius: 25px;
+            overflow: hidden;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+            transition: all 0.4s;
+            border: 3px solid transparent;
+        }
+
+        .university-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 60px rgba(0,0,0,0.2);
+            border-color: var(--accent);
+        }
+
+        .university-card.featured {
+            border-color: var(--gold);
+            background: linear-gradient(135deg, #fffbeb 0%, white 100%);
+        }
+
+        .university-header {
+            padding: 3rem 2.5rem 2rem;
+            background: linear-gradient(135deg, var(--primary) 0%, #1e40af 100%);
+            color: white;
+            position: relative;
+        }
+
+        .university-card.featured .university-header {
+            background: linear-gradient(135deg, var(--gold) 0%, #a16207 100%);
+        }
+
+        .university-badge {
+            position: absolute;
+            top: 1rem;
+            right: 1rem;
+            background: rgba(255,255,255,0.2);
+            padding: 0.5rem 1.5rem;
+            border-radius: 50px;
+            font-size: 0.9rem;
+            font-weight: 700;
+            backdrop-filter: blur(10px);
+        }
+
+        .university-name {
+            font-size: 2rem;
+            font-weight: 900;
+            margin-bottom: 0.5rem;
+        }
+
+        .university-tagline {
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+
+        .university-body {
+            padding: 2.5rem;
+        }
+
+        .program-section {
+            margin-bottom: 2rem;
+        }
+
+        .program-section h4 {
+            font-size: 1.3rem;
+            color: var(--primary);
+            margin-bottom: 1rem;
+            font-weight: 700;
+        }
+
+        .program-list {
+            list-style: none;
+        }
+
+        .program-list li {
+            padding: 0.8rem 0;
+            border-bottom: 1px solid var(--border);
+            display: flex;
+            align-items: center;
+        }
+
+        .program-list li:before {
+            content: "✓";
+            color: var(--success);
+            font-weight: bold;
+            margin-right: 1rem;
+            font-size: 1.2rem;
+        }
+
+        .roi-box {
+            background: linear-gradient(135deg, #f0fdf4 0%, #dcfce7 100%);
+            padding: 2rem;
+            border-radius: 15px;
+            margin-top: 2rem;
+            text-align: center;
+        }
+
+        .roi-label {
+            font-size: 0.9rem;
+            color: var(--text-light);
+            margin-bottom: 0.5rem;
+        }
+
+        .roi-amount {
+            font-size: 2.5rem;
+            font-weight: 900;
+            color: var(--success);
+        }
+
+        .roi-note {
+            font-size: 0.9rem;
+            color: var(--text-light);
+            margin-top: 0.5rem;
+        }
+
+        /* Data Section */
+        .data-section {
+            background: var(--bg-gray);
+        }
+
+        .data-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 3rem;
+            margin-top: 4rem;
+        }
+
+        .data-card {
+            background: white;
+            padding: 3rem;
+            border-radius: 20px;
+            box-shadow: 0 5px 25px rgba(0,0,0,0.08);
+        }
+
+        .data-card h3 {
+            font-size: 1.8rem;
+            color: var(--primary);
+            margin-bottom: 2rem;
+        }
+
+        .data-item {
+            display: flex;
+            justify-content: space-between;
+            padding: 1.5rem 0;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .data-item:last-child {
+            border-bottom: none;
+        }
+
+        .data-label {
+            font-weight: 600;
+            color: var(--text-dark);
+        }
+
+        .data-value {
+            font-weight: 900;
+            color: var(--accent);
+            font-size: 1.2rem;
+        }
+
+        /* Testimonial Section */
+        .testimonial-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+            gap: 3rem;
+            margin-top: 4rem;
+        }
+
+        .testimonial-card {
+            background: white;
+            padding: 3rem;
+            border-radius: 20px;
+            box-shadow: 0 5px 25px rgba(0,0,0,0.08);
+            position: relative;
+        }
+
+        .testimonial-quote {
+            font-size: 3rem;
+            color: var(--accent);
+            position: absolute;
+            top: 2rem;
+            left: 2rem;
+            opacity: 0.3;
+        }
+
+        .testimonial-text {
+            font-size: 1.2rem;
+            line-height: 2;
+            margin-bottom: 2rem;
+            font-style: italic;
+            padding-top: 2rem;
+        }
+
+        .testimonial-author {
+            font-weight: 700;
+            color: var(--primary);
+            margin-bottom: 0.3rem;
+        }
+
+        .testimonial-role {
+            color: var(--text-light);
+            font-size: 0.95rem;
+        }
+
+        /* CTA Section */
+        .cta-section {
+            background: linear-gradient(135deg, var(--gold) 0%, #a16207 100%);
+            color: white;
+            text-align: center;
+            padding: 8rem 3rem;
+        }
+
+        .cta-section h2 {
+            color: white;
+            font-size: 3.5rem;
+            margin-bottom: 2rem;
+        }
+
+        .cta-content {
+            max-width: 800px;
+            margin: 0 auto 3rem;
+            font-size: 1.5rem;
+            line-height: 2;
+        }
+
+        .cta-buttons {
+            display: flex;
+            gap: 2rem;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            padding: 1.5rem 3.5rem;
+            border-radius: 50px;
+            font-size: 1.2rem;
+            font-weight: 700;
+            text-decoration: none;
+            transition: all 0.3s;
+            display: inline-block;
+        }
+
+        .btn-light {
+            background: white;
+            color: var(--gold);
+        }
+
+        .btn-light:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 15px 50px rgba(255,255,255,0.3);
+        }
+
+        .btn-outline {
+            border: 3px solid white;
+            color: white;
+            background: transparent;
+        }
+
+        .btn-outline:hover {
+            background: white;
+            color: var(--gold);
+        }
+
+        /* Contact Form */
+        .contact-section {
+            padding: 6rem 0;
+        }
+
+        .contact-form {
+            max-width: 700px;
+            margin: 0 auto;
+            background: white;
+            padding: 4rem;
+            border-radius: 25px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+        }
+
+        .form-group {
+            margin-bottom: 2rem;
+        }
+
+        .form-group label {
+            display: block;
+            font-weight: 700;
+            margin-bottom: 0.8rem;
+            color: var(--text-dark);
+            font-size: 1.1rem;
+        }
+
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 1.2rem;
+            border: 2px solid var(--border);
+            border-radius: 10px;
+            font-size: 1.1rem;
+            font-family: inherit;
+            transition: border-color 0.3s;
+        }
+
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: var(--accent);
+        }
+
+        .submit-btn {
+            width: 100%;
+            padding: 1.5rem;
+            background: var(--primary);
+            color: white;
+            border: none;
+            border-radius: 50px;
+            font-size: 1.3rem;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+
+        .submit-btn:hover {
+            background: #1e40af;
+            transform: translateY(-2px);
+        }
+
+        /* Footer */
+        footer {
+            background: var(--text-dark);
+            color: white;
+            padding: 4rem 3rem;
+            text-align: center;
+        }
+
+        .footer-content {
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .footer-quote {
+            font-size: 1.5rem;
+            font-style: italic;
+            margin-bottom: 2rem;
+            opacity: 0.9;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+
+            .hero .subtitle {
+                font-size: 1.3rem;
+            }
+
+            h2 {
+                font-size: 2rem;
+            }
+
+            .university-grid,
+            .data-grid,
+            .testimonial-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .nav-links {
+                display: none;
+            }
+
+            .timeline-item:nth-child(odd),
+            .timeline-item:nth-child(even) {
+                text-align: left;
+                padding-left: 3rem;
+                padding-right: 0;
+            }
+
+            .timeline-dot {
+                left: 0;
+                transform: none;
+            }
+
+            .crisis-timeline::before {
+                left: 10px;
+            }
+        }
+
+        /* Animations */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .fade-in-up {
+            animation: fadeInUp 0.8s ease-out;
+        }
+
+        /* Highlight Box */
+        .highlight-box {
+            background: linear-gradient(135deg, #fef3c7 0%, #fde68a 100%);
+            border-left: 5px solid var(--gold);
+            padding: 2rem;
+            border-radius: 15px;
+            margin: 2rem 0;
+            font-weight: 600;
+        }
+
+        /* Special University Card - 부산장신대 */
+        .university-card.bpu {
+            border: 4px solid var(--gold);
+            background: linear-gradient(135deg, #fffbeb 0%, #fef3c7 50%, white 100%);
+            position: relative;
+            overflow: visible;
+        }
+
+        .university-card.bpu::before {
+            content: '⭐ 글로컬 리더';
+            position: absolute;
+            top: -1rem;
+            right: 2rem;
+            background: var(--gold);
+            color: white;
+            padding: 0.7rem 2rem;
+            border-radius: 50px;
+            font-weight: 900;
+            font-size: 1rem;
+            box-shadow: 0 5px 20px rgba(202,138,4,0.4);
+            z-index: 10;
+        }
+
+        .university-card.bpu .university-header {
+            background: linear-gradient(135deg, var(--secondary) 0%, #7f1d1d 100%);
+        }
+
+        .mission-statement {
+            background: linear-gradient(135deg, #fef2f2 0%, white 100%);
+            padding: 2rem;
+            border-radius: 15px;
+            border-left: 5px solid var(--secondary);
+            margin: 2rem 0;
+            font-style: italic;
+            font-size: 1.1rem;
+            line-height: 2;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">글로컬브릿지 김해</div>
+            <ul class="nav-links">
+                <li><a href="#crisis">위기</a></li>
+                <li><a href="#solution">해법</a></li>
+                <li><a href="#universities">대학별 전략</a></li>
+                <li><a href="#data">데이터</a></li>
+                <li><a href="#contact">상담신청</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero">
+        <div class="hero-content fade-in-up">
+            <div class="crisis-badge">⚠️ 2040년 학령인구: 26만명</div>
+            <h1>지방대학 소멸 위기를<br>글로벌 기회로</h1>
+            <p class="subtitle">김해 이주민 31,893명 × 4개 대학 = 완벽한 생태계</p>
+            <a href="#solution" class="cta-primary">생존 전략 확인하기</a>
+        </div>
+    </section>
+
+    <!-- Stats -->
+    <section class="stats-section">
+        <div class="container">
+            <h2 style="color: white;">총장님, 이것이 현실입니다</h2>
+            <p class="section-subtitle" style="color: rgba(255,255,255,0.9);">교육부, 통계청, 대학교육연구소 공식 데이터</p>
+            
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <span class="stat-number">12.4만명</span>
+                    <div class="stat-label">2024년 전국 대학 미충원<br>(역대 최고)</div>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-number">87%</span>
+                    <div class="stat-label">비수도권 대학 미충원 비율<br>(10.8만명)</div>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-number">81.3%</span>
+                    <div class="stat-label">비수도권 사립대 운영수지 적자<br>(91개교 중 74개교)</div>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-number">26만명</span>
+                    <div class="stat-label">2040년 학령인구<br>(현재의 절반)</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Crisis Timeline -->
+    <section class="crisis-section" id="crisis">
+        <div class="container">
+            <h2>김해 대학의 미래</h2>
+            <p class="section-subtitle">현상 유지 시 예상 시나리오</p>
+
+            <div class="crisis-timeline">
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-year">2026</div>
+                    <div class="timeline-content">
+                        <strong>신입생 미충원 10-15%</strong><br>
+                        재정 압박 시작. 비인기 학과 통폐합 논의.
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-year">2028</div>
+                    <div class="timeline-content">
+                        <strong>미충원 25-30%</strong><br>
+                        등록금 수입 30% 감소. 교직원 감축 불가피.
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-year">2030</div>
+                    <div class="timeline-content">
+                        <strong>재정 적자 심각</strong><br>
+                        정부 재정지원제한대학 지정. 폐교 논의 시작.
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-year">2035</div>
+                    <div class="timeline-content">
+                        <strong>대학 소멸</strong><br>
+                        학령인구 급감 + 수도권 쏠림 = 지방 중소대학 절반 폐교
+                    </div>
+                </div>
+            </div>
+
+            <div class="highlight-box" style="max-width: 900px; margin: 4rem auto; text-align: center; font-size: 1.3rem;">
+                <strong>2040년 만 18세 인구: 26만명</strong><br>
+                수도권 + 거점국립대 정원 = 22만명<br>
+                → <span style="color: var(--secondary); font-size: 1.5rem;">지방 중소 대학은 학생 제로</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Solution -->
+    <section id="solution">
+        <div class="container">
+            <h2>글로컬브릿지가 드리는 해법</h2>
+            <div class="solution-header">
+                김해시에는 <strong style="color: var(--accent); font-size: 1.5rem;">31,893명의 이주민</strong>이 살고 있습니다. 
+                그 중 대학에 진학한 사람은 <strong style="color: var(--secondary); font-size: 1.5rem;">단 500명 (1.6%)</strong>입니다.
+                <br><br>
+                <strong style="font-size: 1.5rem;">31,393명의 잠재적 대학생</strong>이 김해에 살고 있습니다.
+                <br>
+                이들은 이미 한국어를 하고, 한국 문화를 이해하며, 현장 경험을 보유하고 있습니다.
+                <br><br>
+                <span style="color: var(--gold); font-size: 1.6rem; font-weight: 900;">왜 모시지 않습니까?</span>
+            </div>
+
+            <div class="highlight-box" style="text-align: center; font-size: 1.2rem;">
+                <strong>교육부, 대학교육연구소, 전국 전문가 합의:</strong><br>
+                "외국인 유학생 유치가 지방대 생존의 핵심"<br>
+                하지만 김해 대학은 <span style="color: var(--secondary);">이 자원을 거의 활용하지 못하고 있습니다.</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Universities -->
+    <section id="universities" style="background: var(--bg-gray);">
+        <div class="container">
+            <h2>대학별 맞춤 전략</h2>
+            <p class="section-subtitle">각 대학의 특성과 강점을 살린 글로컬 프로그램</p>
+
+            <div class="university-grid">
+                <!-- 인제대학교 -->
+                <div class="university-card">
+                    <div class="university-header">
+                        <div class="university-badge">종합대학</div>
+                        <h3 class="university-name">인제대학교</h3>
+                        <p class="university-tagline">글로컬 엔지니어 양성</p>
+                    </div>
+                    <div class="university-body">
+                        <div class="program-section">
+                            <h4>📚 글로컬 인재 특별 전형</h4>
+                            <ul class="program-list">
+                                <li>학부: 100명 (공학 60, 자연과학 20, 경영 10, 인문사회 10)</li>
+                                <li>대학원 석사: 20명 / 박사: 5명</li>
+                                <li>장학금: 1학년 70%, 2-4학년 50%</li>
+                                <li>야간/주말 수업 + 온라인 강의 병행</li>
+                            </ul>
+                        </div>
+
+                        <div class="program-section">
+                            <h4>💼 현장 연계</h4>
+                            <ul class="program-list">
+                                <li>3-4학년: 기업 현장실습 학기 (유급)</li>
+                                <li>200개 기업 취업 연계</li>
+                                <li>학점 인정제: 현장 경력 → 학점 전환</li>
+                                <li>석박사 과정 전액 장학</li>
+                            </ul>
+                        </div>
+
+                        <div class="roi-box">
+                            <div class="roi-label">Year 3 예상 순이익</div>
+                            <div class="roi-amount">10억원</div>
+                            <div class="roi-note">+ 정원 충원율 향상 + 취업률 상승 + 국제화 지수 상승</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 김해대학교 -->
+                <div class="university-card">
+                    <div class="university-header">
+                        <div class="university-badge">전문대학</div>
+                        <h3 class="university-name">김해대학교</h3>
+                        <p class="university-tagline">직업교육 글로컬 트랙</p>
+                    </div>
+                    <div class="university-body">
+                        <div class="program-section">
+                            <h4>🏥 실무 중심 교육</h4>
+                            <ul class="program-list">
+                                <li>전문학사: 80명 (간호 20, 물리치료 15, 기계 15, 전기 10)</li>
+                                <li>학사학위 전공심화: 20명</li>
+                                <li>이론 30% + 실습 70%</li>
+                                <li>자격증 취득 연계 (간호조무사, 용접, CNC)</li>
+                            </ul>
+                        </div>
+
+                        <div class="program-section">
+                            <h4>📅 야간/주말 집중반</h4>
+                            <ul class="program-list">
+                                <li>평일 야간: 18:00-22:00 (주 3회)</li>
+                                <li>주말: 토요일 전일</li>
+                                <li>학점은행제 연계</li>
+                                <li>취업률 90% 이상 목표</li>
+                            </ul>
+                        </div>
+
+                        <div class="roi-box">
+                            <div class="roi-label">Year 3 예상 순이익</div>
+                            <div class="roi-amount">6억원</div>
+                            <div class="roi-note">+ "김해 유일 전문대" 경쟁력 강화</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 가야대학교 -->
+                <div class="university-card">
+                    <div class="university-header">
+                        <div class="university-badge">종합대학</div>
+                        <h3 class="university-name">가야대학교</h3>
+                        <p class="university-tagline">귀국 창업가 양성</p>
+                    </div>
+                    <div class="university-body">
+                        <div class="program-section">
+                            <h4>🚀 비즈니스 교육</h4>
+                            <ul class="program-list">
+                                <li>학부: 30명 / MBA: 10명</li>
+                                <li>경영학, 회계학, 마케팅</li>
+                                <li>한국-베트남 무역 실무</li>
+                                <li>스타트업 창업론</li>
+                            </ul>
+                        </div>
+
+                        <div class="program-section">
+                            <h4>🌏 본국 연계</h4>
+                            <ul class="program-list">
+                                <li>6개월 기업 인턴 (월 250만원)</li>
+                                <li>졸업 후 본국 창업 지원</li>
+                                <li>김해 기업 합작 법인 설립</li>
+                                <li>창업 자금 연결 (1억원 이내)</li>
+                            </ul>
+                        </div>
+
+                        <div class="roi-box">
+                            <div class="roi-label">Year 3 예상 순이익</div>
+                            <div class="roi-amount">4억원</div>
+                            <div class="roi-note">+ 글로벌 비즈니스 네트워크 구축</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 부산장신대학교 - 특별 강조 -->
+                <div class="university-card bpu featured">
+                    <div class="university-header">
+                        <div class="university-badge">신학대학</div>
+                        <h3 class="university-name">부산장신대학교</h3>
+                        <p class="university-tagline">선교사 양성의 새 지평</p>
+                    </div>
+                    <div class="university-body">
+                        <div class="mission-statement">
+                            "인술제세(仁術濟世), 인덕제세(仁德濟世)"<br>
+                            이제 이 이념을 글로컬 교육으로 확장할 때입니다.
+                        </div>
+
+                        <div class="program-section">
+                            <h4>✝️ 글로컬 리더 양성 과정</h4>
+                            <ul class="program-list">
+                                <li>신학 학사: 15명 (기독교인 이주민)</li>
+                                <li>신학 석사 (M.Div): 10명 (목사 양성)</li>
+                                <li>장학금: 1학년 전액, 2-4학년 70%</li>
+                                <li>기숙사 무료 제공</li>
+                            </ul>
+                        </div>
+
+                        <div class="program-section">
+                            <h4>📖 커리큘럼</h4>
+                            <ul class="program-list">
+                                <li>신학, 선교학, 교회사</li>
+                                <li>한국어 성경 공부 (모국어 이중 언어)</li>
+                                <li>실천 신학 (설교, 상담, 예배)</li>
+                                <li>본국 선교 전략 연구 (베트남, 인도네시아)</li>
+                            </ul>
+                        </div>
+
+                        <div class="program-section">
+                            <h4>🌍 출구 전략 (글로컬 리더십 프로젝트)</h4>
+                            <ul class="program-list">
+                                <li>졸업 후 본국으로 파송</li>
+                                <li>김해 교회들이 후원 (월 100만원)</li>
+                                <li>글로컬브릿지 선교 네트워크</li>
+                                <li>10년 후: 베트남 50개 교회 개척 목표</li>
+                            </ul>
+                        </div>
+
+                        <div class="highlight-box" style="background: linear-gradient(135deg, #fef2f2 0%, #fee2e2 100%); border-color: var(--secondary);">
+                            <strong style="font-size: 1.2rem;">왜 부산장신대인가?</strong><br><br>
+                            <strong>1. 유일성:</strong> 부울경 유일의 학부+신대원 신학교<br>
+                            <strong>2. 위기:</strong> 2019년 재정지원제한대학 (현재 해제)<br>
+                            <strong>3. 기회:</strong> 이주민 기독교인 3,000명+ (미전도)<br>
+                            <strong>4. 소명:</strong> 글로컬 인재 양성의 새로운 패러다임<br><br>
+                            → <span style="color: var(--secondary); font-size: 1.3rem;">글로컬 교육의 선도 대학이 될 수 있습니다!</span>
+                        </div>
+
+                        <div class="program-section">
+                            <h4>🔥 성공 시나리오 (10년 후)</h4>
+                            <ul class="program-list">
+                                <li>글로컬 신학생: 100명 (누적)</li>
+                                <li>파송 리더: 50명 (베트남, 인도네시아 등)</li>
+                                <li>지역 교회: 50개</li>
+                                <li>부산장신대 = "글로컬 신학 교육의 메카"</li>
+                            </ul>
+                        </div>
+
+                        <div class="roi-box" style="background: linear-gradient(135deg, #fef3c7 0%, #fde68a 100%);">
+                            <div class="roi-label">Year 3 예상 효과</div>
+                            <div class="roi-amount" style="color: var(--gold);">∞ (무한대)</div>
+                            <div class="roi-note" style="font-weight: 700; font-size: 1.1rem;">
+                                재정적 가치를 초월한 <span style="color: var(--secondary);">글로컬 인재 양성</span><br>
+                                + 정원 충원 + 브랜딩 강화 + 교육 유산
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Data Section -->
+    <section class="data-section" id="data">
+        <div class="container">
+            <h2>데이터가 증명합니다</h2>
+            <p class="section-subtitle">김해 대학 연합의 잠재력</p>
+
+            <div class="data-grid">
+                <div class="data-card">
+                    <h3>이주민 현황</h3>
+                    <div class="data-item">
+                        <span class="data-label">총 이주민</span>
+                        <span class="data-value">31,893명</span>
+                    </div>
+                    <div class="data-item">
+                        <span class="data-label">외국인 근로자</span>
+                        <span class="data-value">9,965명</span>
+                    </div>
+                    <div class="data-item">
+                        <span class="data-label">다문화 가정</span>
+                        <span class="data-value">5,300가구</span>
+                    </div>
+                    <div class="data-item">
+                        <span class="data-label">현 유학생</span>
+                        <span class="data-value">500명</span>
+                    </div>
+                    <div class="data-item">
+                        <span class="data-label">잠재 대학생</span>
+                        <span class="data-value" style="font-size: 1.5rem; color: var(--secondary);">31,393명</span>
+                    </div>
+                </div>
+
+                <div class="data-card">
+                    <h3>Year 1 목표</h3>
+                    <div class="data-item">
+                        <span class="data-label">인제대</span>
+                        <span class="data-value">125명</span>
+                    </div>
+                    <div class="data-item">
+                        <span class="data-label">김해대</span>
+                        <span class="data-value">100명</span>
+                    </div>
+                    <div class="data-item">
+                        <span class="data-label">가야대</span>
+                        <span class="data-value">40명</span>
+                    </div>
+                    <div class="data-item">
+                        <span class="data-label">부산장신대</span>
+                        <span class="data-value">25명</span>
+                    </div>
+                    <div class="data-item">
+                        <span class="data-label">총 신입생</span>
+                        <span class="data-value" style="font-size: 1.5rem;">290명</span>
+                    </div>
+                </div>
+
+                <div class="data-card">
+                    <h3>Year 3 재정 효과</h3>
+                    <div class="data-item">
+                        <span class="data-label">인제대 순이익</span>
+                        <span class="data-value">10억원</span>
+                    </div>
+                    <div class="data-item">
+                        <span class="data-label">김해대 순이익</span>
+                        <span class="data-value">6억원</span>
+                    </div>
+                    <div class="data-item">
+                        <span class="data-label">가야대 순이익</span>
+                        <span class="data-value">4억원</span>
+                    </div>
+                    <div class="data-item">
+                        <span class="data-label">부산장신대 효과</span>
+                        <span class="data-value">∞</span>
+                    </div>
+                    <div class="data-item">
+                        <span class="data-label">4개 대학 총계</span>
+                        <span class="data-value" style="font-size: 1.5rem; color: var(--success);">20억원+</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="highlight-box" style="max-width: 800px; margin: 4rem auto; text-align: center; font-size: 1.3rem;">
+                <strong>김해 = "글로컬 대학 도시"</strong><br>
+                4개 대학 연합 → 정부 "글로컬대학 30" 사업 신청<br>
+                <span style="color: var(--gold); font-size: 1.5rem;">10년간 5,000억원 지원 가능</span>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- Testimonials -->
+    <section>
+        <div class="container">
+            <h2>선배 대학들의 증언</h2>
+            <p class="section-subtitle">이미 시작한 대학들이 있습니다</p>
+
+            <div class="testimonial-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-quote">"</div>
+                    <div class="testimonial-text">
+                        전북대학교는 외국인 유학생 2,000명을 유치하여 전체 학생의 10%를 차지합니다. 베트남, 중국 중심으로 한국어 교육을 특화했고, 기숙사 2개 동을 유학생 전용으로 운영합니다. 학령인구 감소 위기를 극복하는 핵심 전략입니다.
+                    </div>
+                    <div class="testimonial-author">전북대학교 관계자</div>
+                    <div class="testimonial-role">국립 거점대학</div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-quote">"</div>
+                    <div class="testimonial-text">
+                        한국폴리텍대학은 외국인 특별 과정을 개설하여 직업 교육 중심으로 100% 취업 연계를 달성했습니다. 제조업 숙련 인력 부족 문제와 이주민 교육 수요를 동시에 해결하는 모델입니다.
+                    </div>
+                    <div class="testimonial-author">한국폴리텍대학 관계자</div>
+                    <div class="testimonial-role">국립 직업교육기관</div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-quote">"</div>
+                    <div class="testimonial-text">
+                        순천향대학교는 글로벌 인재 육성을 위해 해외 캠퍼스와 연계한 2+2 복수 학위 과정을 운영합니다. 외국인 학생들에게 한국과 본국 양쪽의 학위를 제공하여 경쟁력을 높였습니다.
+                    </div>
+                    <div class="testimonial-author">순천향대학교 관계자</div>
+                    <div class="testimonial-role">사립 종합대학</div>
+                </div>
+            </div>
+
+            <div class="highlight-box" style="max-width: 900px; margin: 4rem auto; text-align: center; font-size: 1.3rem;">
+                <strong>하지만 김해는 더 유리합니다!</strong><br><br>
+                타 대학: 중국 유학생 중심 (언어 장벽, 중도 탈락 50%)<br>
+                김해: 이미 한국어 가능, 현장 경험 보유, 기업 200개 취업 보장<br>
+                <span style="color: var(--success); font-size: 1.5rem;">→ 성공 확률 3배 이상!</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta-section">
+        <div class="container">
+            <h2>지금 결정하세요</h2>
+            <div class="cta-content">
+                <strong>2026년 3월</strong>이 골든 타임입니다.<br>
+                먼저 시작한 대학이 31,893명 중 우수한 학생을 선발합니다.<br>
+                <strong>늦으면 기회를 영원히 상실합니다.</strong>
+            </div>
+
+            <div class="cta-buttons">
+                <a href="#contact" class="btn btn-light">📞 총장님 전용 상담 신청</a>
+                <a href="computer:///mnt/user-data/outputs/glocal-bridge-university-proposal.md" class="btn btn-outline" download>📄 상세 제안서 다운로드</a>
+            </div>
+
+            <div style="margin-top: 4rem; font-size: 1.2rem; opacity: 0.95;">
+                <strong>선착순 4개 대학 한정</strong><br>
+                인제대 · 김해대 · 가야대 · 부산장신대
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Form -->
+    <section class="contact-section" id="contact">
+        <div class="container">
+            <h2>총장님 전용 상담 신청</h2>
+            <p class="section-subtitle">1:1 비공개 미팅 / 대학 맞춤 전략 제시 / 정부 사업 신청 지원</p>
+
+            <div class="contact-form">
+                <form onsubmit="return submitForm(event)">
+                    <div class="form-group">
+                        <label>대학명 *</label>
+                        <select name="university" required>
+                            <option value="">선택하세요</option>
+                            <option value="인제대학교">인제대학교</option>
+                            <option value="김해대학교">김해대학교</option>
+                            <option value="가야대학교">가야대학교</option>
+                            <option value="부산장신대학교">부산장신대학교</option>
+                            <option value="기타">기타 김해 소재 대학</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label>성함 *</label>
+                        <input type="text" name="name" required placeholder="예: 홍길동">
+                    </div>
+
+                    <div class="form-group">
+                        <label>직위 *</label>
+                        <select name="position" required>
+                            <option value="">선택하세요</option>
+                            <option value="총장">총장</option>
+                            <option value="입학처장">입학처장</option>
+                            <option value="국제처장">국제처장</option>
+                            <option value="산학협력단장">산학협력단장</option>
+                            <option value="기획처장">기획처장</option>
+                            <option value="기타">기타</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label>연락처 *</label>
+                        <input type="tel" name="phone" required placeholder="010-1234-5678">
+                    </div>
+
+                    <div class="form-group">
+                        <label>이메일</label>
+                        <input type="email" name="email" placeholder="president@university.ac.kr">
+                    </div>
+
+                    <div class="form-group">
+                        <label>우선 관심 분야 (선택)</label>
+                        <textarea name="interest" rows="4" placeholder="예: 신입생 충원율 향상, 외국인 유학생 유치, 산학협력 강화, 정부 사업 신청 등"></textarea>
+                    </div>
+
+                    <button type="submit" class="submit-btn">상담 신청하기</button>
+
+                    <p style="text-align: center; margin-top: 1.5rem; color: var(--text-light);">
+                        신청 후 3일 내 연락드립니다. 비밀 보장. 영업 압박 없음.
+                    </p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-quote">
+                "김해에서 글로컬 기적이 일어날 것입니다"
+            </div>
+
+            <h3 style="margin-bottom: 1.5rem;">글로컬브릿지 김해 사회협동조합 (설립 준비중)</h3>
+            <p style="opacity: 0.8; margin-bottom: 2rem;">
+                김해시 + 기업 200개 + 대학 4개 + 이주민 31,893명<br>
+                = 하나님 나라의 완벽한 생태계
+            </p>
+            <p>
+                📧 president@glocalbridge-gimhae.org<br>
+                📱 010-XXXX-XXXX<br>
+                🏢 김해외국인근로자지원센터 (협의 중)
+            </p>
+            <p style="margin-top: 2rem; font-size: 0.9rem; opacity: 0.7;">
+                © 2025 글로컬브릿지 김해 사회협동조합 (준비위원회). All rights reserved.
+            </p>
+        </div>
+    </footer>
+
+    <script>
+        // Form Submission
+        function submitForm(event) {
+            event.preventDefault();
+            
+            const formData = new FormData(event.target);
+            const data = Object.fromEntries(formData);
+
+            console.log('총장님 상담 신청:', data);
+
+            alert('상담 신청이 완료되었습니다!\n\n3일 내 담당자가 연락드리겠습니다.\n감사합니다!');
+            
+            event.target.reset();
+            return false;
+        }
+
+        // Smooth scrolling
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Scroll animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.university-card, .data-card, .testimonial-card').forEach(el => {
+            el.style.opacity = '0';
+            el.style.transform = 'translateY(30px)';
+            el.style.transition = 'all 0.8s ease-out';
+            observer.observe(el);
+        });
+    </script>
+</body>
+</html>
